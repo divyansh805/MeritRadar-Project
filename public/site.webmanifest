@@ -1,0 +1,17 @@
+{
+  "name": "MeritRadar — Your Potential. Your Opportunities.",
+  "short_name": "MeritRadar",
+  "description": "AI-powered career intelligence platform connecting student skills, assessments, resume readiness, and employment opportunities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/assets/aistudio/Education_Radar_Gradient_Logo_c2f3e4fb.png",
+      "sizes": "1536x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

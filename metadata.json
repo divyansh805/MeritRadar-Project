@@ -1,0 +1,8 @@
+{
+  "name": "MeritRadar — Career Intelligence & Opportunity Discovery Platform",
+  "description": "Your Potential. Your Opportunities. MeritRadar connects student skills, assessments, resume intelligence, and company hiring benchmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
