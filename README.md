@@ -38,15 +38,11 @@ It transforms career preparation into a more structured, personalized and data-d
 
 ### 1. MeritRadar Landing Page
 
-<p align="center">
-  <img src="assets/meritradar-landing.webp" alt="MeritRadar landing page and AI-powered career intelligence preview" width="100%"/>
-</p>
+![MeritRadar landing page and AI-powered career intelligence preview](./meritradar-landing.webp)
 
 ### 2. MeritRadar Workflow & Core Modules
 
-<p align="center">
-  <img src="assets/meritradar-workflow.webp" alt="MeritRadar workflow featuring Job Intelligence, Opportunity Unlock Radar, Profile Builder and Resume Intelligence" width="100%"/>
-</p>
+![MeritRadar workflow featuring Job Intelligence, Opportunity Unlock Radar, Profile Builder and Resume Intelligence](./meritradar-workflow.webp)
 
 ---
 
