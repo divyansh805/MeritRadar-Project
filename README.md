@@ -1,192 +1,207 @@
-# 🎯 MeritRadar — Your Potential. Your Opportunities.
+
+# 🚀 MeritRadar
+### Your Potential. Your Opportunities.
 
 <p align="center">
-  <strong>AI-Powered Career Intelligence Platform</strong>
+  <strong>AI-Powered Career Intelligence & Opportunity Matching Platform</strong>
+  <br/>
+  Bridging the gap between student skills and industry expectations.
 </p>
 
 <p align="center">
-  Helping students understand their skills, evaluate job readiness, and discover opportunities aligned with their potential.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Career%20Intelligence-0F766E?style=for-the-badge" />
+  <a href="https://meritradar-project.onrender.com">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-Explore%20MeritRadar-0F9D8A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Backend-Express-000000?style=for-the-badge&logo=express" />
+  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 </p>
 
 ---
 
-## ✨ About MeritRadar
+## 🌟 About MeritRadar
 
-**MeritRadar** is an AI-powered career intelligence platform designed to bridge the gap between academic learning, technical skills, and industry expectations.
+MeritRadar is an AI-powered career intelligence platform designed to help students understand industry expectations, evaluate their skills, identify skill gaps and discover relevant career opportunities.
 
-Traditional job platforms primarily focus on displaying vacancies. MeritRadar takes a more intelligence-driven approach: it helps students understand what companies expect, evaluate their existing capabilities, identify skill gaps, and discover opportunities that align with their profiles.
+Traditional job platforms primarily focus on displaying vacancies. MeritRadar takes a different approach by connecting student profiles, resume intelligence, job requirements and skill-based opportunity discovery in one centralized platform.
 
-The platform brings student career development and company intelligence together in one unified ecosystem.
+It transforms career preparation into a more structured, personalized and data-driven experience.
 
-**Our vision:** Make career opportunities more understandable, measurable, and accessible to students.
-
----
-
-## 🚀 Core Features
-
-### 🎓 1. Student Career Workspace
-
-A dedicated workspace that helps students understand and improve their career readiness.
-
-- **Job Description Intelligence:** Analyse job descriptions to identify required skills, preferred skills, experience expectations, and eligibility criteria.
-- **Profile Builder:** Create a structured professional profile covering education, skills, projects, internships, certifications, achievements, and career preferences.
-- **Resume Intelligence:** Upload PDF, DOCX, or TXT resumes and evaluate resume readiness across multiple dimensions.
-- **Skills Assessment:** Verify technical knowledge and evaluate proficiency through structured assessments.
-- **Opportunity Unlock Radar:** Discover relevant opportunities through competency-based matching, including:
-  - Direct Match
-  - Hidden Opportunities
-  - Almost Eligible
-
-### 🏢 2. Company Intelligence Portal
-
-A dedicated company research and recruitment intelligence experience.
-
-- Explore structured company profiles.
-- Access detailed company intelligence dossiers with 22 information sections.
-- Understand technical competency expectations.
-- Explore Bloom-based cognitive proficiency matrices.
-- Navigate 10-level technical competency roadmaps.
-- Examine company-specific skill and role expectations.
-
-### 🤖 3. AI-Powered Intelligence
-
-MeritRadar integrates Google Gemini to support intelligent job description analysis and resume evaluation through its backend API.
-
-The goal is to turn unstructured career information into understandable, actionable insights.
-
-### 🔍 4. Smarter Skill-to-Opportunity Matching
-
-MeritRadar goes beyond simple keyword matching by considering profile skills, job requirements, competency benchmarks, and readiness signals to help surface relevant opportunities.
+**Live Demo:** https://meritradar-project.onrender.com
 
 ---
 
-## 🧭 How MeritRadar Works
+## ✨ Key Features
 
-```text
-           STUDENT JOURNEY
+### 🎯 1. AI-Powered Job Description Analysis
+- Analyse job descriptions using AI.
+- Extract essential technical skills and qualifications.
+- Understand experience and eligibility requirements.
+- Identify important competencies expected by employers.
 
-        Create Your Profile
-                |
-                v
-       Analyse a Job Description
-                |
-                v
-       Identify Required Skills
-                |
-                v
-        Assess Your Readiness
-                |
-                v
-       Discover Skill Gaps
-                |
-                v
-        Unlock Opportunities
+### 🧑‍🎓 2. Intelligent Student Profile Builder
+- Create structured professional profiles.
+- Add education, skills, projects and experience.
+- Build a career profile through manual inputs or resume-based information.
 
+### 📄 3. Resume Intelligence
+- Upload and parse PDF resumes.
+- Extract relevant candidate information.
+- Evaluate resume relevance and quality.
+- Identify strengths and areas for improvement.
 
-          COMPANY JOURNEY
+### 🧠 4. Intelligent Skill Matching
+- Compare candidate skills with job requirements.
+- Identify matching and missing competencies.
+- Understand the alignment between student capabilities and industry expectations.
 
-        Explore Companies
-                |
-                v
-       View Company Intelligence
-                |
-                v
-      Understand Skill Expectations
-                |
-                v
-       Explore Competency Levels
+### 📊 5. Skills Assessment
+- Evaluate technical knowledge.
+- Identify strengths and improvement areas.
+- Gain insights into career readiness.
+
+### 🎯 6. Opportunity Unlock Radar
+- Discover relevant career opportunities.
+- Identify direct skill matches.
+- Explore differently titled roles with similar requirements.
+- Highlight opportunities where only a few skills or eligibility requirements may be missing.
+
+### 📈 7. Student Career Workspace
+- Access profile information.
+- Review career analysis and reports.
+- Explore skill-related insights.
+- Manage career preparation activities from one place.
+
+### 🏢 8. Company Intelligence Portal
+- Dedicated company-facing experience.
+- Explore structured company information.
+- Access company and talent-related intelligence.
+
+---
+
+## 🔄 How MeritRadar Works
+
+MeritRadar connects the complete student career preparation journey.
+
+```mermaid
+flowchart TD
+    A([Get Started]) --> B[Create Student Profile]
+    B --> C[Upload Resume / Enter Details]
+    C --> D[Analyse Job Description]
+    D --> E[Extract Required Skills]
+    E --> F[Compare Skills with Profile]
+    F --> G[Identify Skill Gaps]
+    G --> H[Skills Assessment]
+    H --> I[Opportunity Unlock Radar]
+    I --> J([Discover Relevant Opportunities])
+
+    style A fill:#0f766e,color:#fff
+    style J fill:#0f766e,color:#fff
+    style F fill:#dbeafe,color:#1e3a8a
+    style G fill:#fef3c7,color:#92400e
+```
+
+## 🧩 Skill-to-Opportunity Intelligence
+
+The platform connects student competencies with employer expectations to help uncover relevant career paths.
+
+```mermaid
+flowchart LR
+    A[Student Skills] --> D{MeritRadar Matching Engine}
+    B[Job Requirements] --> D
+    C[Profile & Eligibility] --> D
+
+    D --> E[Direct Match]
+    D --> F[Hidden Opportunities]
+    D --> G[Almost Eligible]
+
+    style D fill:#0f766e,color:#fff
+    style E fill:#dcfce7,color:#166534
+    style F fill:#ede9fe,color:#5b21b6
+    style G fill:#ffedd5,color:#9a3412
+```
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TB
+    U[Students and Companies] --> FE[React + TypeScript Frontend]
+
+    FE <--> DB[(Supabase / PostgreSQL)]
+    FE --> BE[Node.js + Express Backend]
+
+    BE --> AI[Google Gemini API]
+    BE --> RP[Resume and PDF Processing]
+
+    AI --> BE
+    RP --> BE
+    BE --> FE
+
+    style FE fill:#dbeafe,color:#1e3a8a
+    style BE fill:#ccfbf1,color:#134e4a
+    style DB fill:#dcfce7,color:#14532d
+    style AI fill:#f3e8ff,color:#581c87
 ```
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Layer | Technologies |
+| Category | Technologies |
 |---|---|
-| Frontend | React 19, TypeScript |
-| Styling | Tailwind CSS |
-| UI & Animations | Motion, Lucide React |
-| Routing | React Router |
-| Backend | Node.js, Express |
-| AI Integration | Google Gemini API |
+| Frontend | React.js, TypeScript |
+| Styling | Tailwind CSS, CSS |
+| Backend | Node.js, Express.js |
 | Database | Supabase, PostgreSQL |
-| Data Fetching | TanStack React Query |
-| Charts | Recharts |
+| AI Integration | Google Gemini API |
+| API Development | RESTful APIs |
+| Resume Processing | PDF Parsing, Text Extraction |
+| Build Tool | Vite |
+| Version Control | Git, GitHub |
+| Deployment | Render |
 | Testing | Vitest |
 
 ---
 
-## 🏗️ Project Architecture
+## 💡 What Makes MeritRadar Different?
 
-```text
-MeritRadar/
-│
-├── components/
-│   ├── core/
-│   └── motion-primitives/
-│
-├── public/
-│   └── assets/
-│
-├── server/
-│   ├── createApp.ts
-│   └── geminiService.ts
-│
-├── src/
-│   ├── components/
-│   │   ├── candidate/
-│   │   ├── landing/
-│   │   └── ui/
-│   │
-│   ├── context/
-│   ├── data/
-│   ├── lib/
-│   ├── pages/
-│   │   ├── candidate/
-│   │   └── ...
-│   ├── test/
-│   └── types/
-│
-├── supabase/
-│   └── migrations/
-│
-├── server.ts
-├── package.json
-├── vite.config.ts
-└── README.md
-```
+| Traditional Career Platforms | MeritRadar |
+|---|---|
+| Focus on job listings | Focus on career intelligence |
+| Basic job discovery | AI-powered job description analysis |
+| Limited skill insights | Detailed skill gap identification |
+| Separate career preparation tools | Centralized career workspace |
+| Conventional role matching | Skill-based opportunity discovery |
+| Limited student insights | Personalized career-readiness insights |
+
+### Our Core Objective
+
+To bridge the gap between academic skills and industry expectations by transforming resumes, job descriptions and student competencies into meaningful career insights.
 
 ---
 
-## ⚙️ Getting Started
-
-Follow these steps to run MeritRadar locally.
+## 🚀 Getting Started
 
 ### Prerequisites
-
-- Node.js (LTS recommended)
+- Node.js
 - npm
 - Git
-- Supabase project (for database-backed functionality)
-- Google Gemini API key (for AI-powered backend functionality)
+- Supabase project credentials
+- Google Gemini API key
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/divyansh805/MeritRadar.git
+git clone https://github.com/divyansh805/MeritRadar-Project.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd MeritRadar
+cd MeritRadar-Project
 ```
 
 ### 3. Install Dependencies
@@ -197,129 +212,85 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file in the root directory using `.env.example` as a reference.
+Create a `.env` file in the project root and configure the required credentials:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
-
 VITE_SUPABASE_URL=your_supabase_project_url
 VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
-
-# Optional
-VITE_CONTACT_EMAIL=your_contact_email
 ```
 
-**Important:** Never expose private API keys, Supabase secret keys, or service-role credentials in frontend code or public repositories.
+Never upload private API keys or secret credentials to a public repository.
 
-### 5. Start the Development Server
+### 5. Run the Development Server
 
 ```bash
 npm run dev
 ```
 
-The application will start on:
-
-```text
-http://localhost:3000
-```
-
----
-
-## 🔐 Backend API
-
-MeritRadar includes an Express backend for AI-powered operations.
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| GET | `/api/health` | Check backend and AI configuration |
-| POST | `/api/jd/analyze` | Analyse job description text |
-| POST | `/api/resume/test` | Evaluate resume content |
-
-### Security & Reliability
-
-The backend includes:
-
-- AI endpoint rate limiting.
-- Input validation and sanitisation.
-- Maximum AI text input length of 50,000 characters.
-- JSON request body size limit of 2 MB.
-- Structured error responses.
-- Health and AI configuration checks.
-
-AI analysis endpoints are rate-limited to 10 requests per minute per IP address.
-
----
-
-## 🧪 Testing & Quality
-
-MeritRadar includes a Vitest-based testing suite covering important application workflows and functionality.
-
-Run the available checks:
+### 6. Create a Production Build
 
 ```bash
-# Run tests
-npm run test
-
-# TypeScript validation
-npm run lint
-
-# Production frontend build
 npm run build
 ```
 
 ---
 
-## 🔒 Authentication & Data
+## 🔐 Security & Reliability
 
-- Student demo authentication currently uses local browser storage.
-- Company authentication is integrated with the configured authentication provider.
-- Supabase provides database connectivity for supported platform functionality.
-- Database access is governed by Supabase Row Level Security policies.
-
-**Note:** Browser-local student demo authentication is intended for demonstration purposes and should not be treated as production-grade authentication.
-
----
-
-## 🎯 What Makes MeritRadar Different?
-
-| Traditional Job Platforms | MeritRadar |
-|---|---|
-| Focus on job listings | Focus on career intelligence |
-| Basic keyword matching | Competency-oriented matching |
-| Limited skill-gap visibility | Structured skill assessment |
-| Job discovery first | Readiness and opportunity discovery |
-| Company information scattered | Organised company intelligence |
-
-MeritRadar aims to help students answer three important questions:
-
-1. What do companies actually expect from me?
-2. How ready am I for the opportunities I want?
-3. What can I improve to unlock more opportunities?
+- Supabase Row Level Security policies for database access control.
+- Backend API-based AI integration.
+- Input validation and request handling.
+- Environment-based configuration for sensitive credentials.
+- Structured separation between frontend and backend functionality.
 
 ---
 
 ## 🔮 Future Scope
 
-MeritRadar can evolve further with:
-
-- Advanced personalised career recommendations.
-- Deeper company and role intelligence.
-- Improved student progress tracking.
-- More detailed competency benchmarking.
-- Expanded industry and opportunity datasets.
+- More personalized career recommendations.
+- Expanded company and job-role intelligence.
+- Advanced competency benchmarking.
+- Improved career progress tracking.
+- More detailed industry-specific skill insights.
+- Enhanced opportunity recommendation capabilities.
 
 ---
 
-## 👨‍💻 Project
+## 🎯 Project Impact
 
-**MeritRadar — Your Potential. Your Opportunities.**
+MeritRadar aims to make career preparation more accessible and practical by helping students:
 
-Built with a vision to make career intelligence more accessible and actionable for students.
+- Understand what employers actually expect.
+- Evaluate their existing technical competencies.
+- Recognize missing skills before applying.
+- Discover opportunities beyond conventional job titles.
+- Make informed decisions about their career development.
+
+---
+
+## 👨‍💻 Project Information
+
+**Project Name:** MeritRadar
+
+**Project Category:** AI / Career Technology / EdTech
+
+**Application Type:** Full-Stack Web Application
+
+**Deployment:** Render
+
+**Repository:** https://github.com/divyansh805/MeritRadar-Project
+
+**Live Application:** https://meritradar-project.onrender.com
+
+---
 
 <p align="center">
-  <strong>Understand Your Skills. Discover Your Potential. Unlock Your Opportunities.</strong>
-</p>
-
-<p align="center">
-  ⭐ If you find MeritRadar interesting, consider giving this repository a star!
+  <strong>MERITRADAR</strong>
+  <br/>
+  Your Potential. Your Opportunities.
+  <br/><br/>
+  <em>Understand Your Skills. Discover Your Potential. Unlock Your Opportunities.</em>
+  <br/><br/>
+  ⭐ If you find this project interesting, consider giving the repository a star!
 </p>
