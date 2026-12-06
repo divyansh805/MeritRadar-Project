@@ -1,22 +1,26 @@
+<div align="center">
 
 # 🚀 MeritRadar
 ### Your Potential. Your Opportunities.
 
-<p align="center">
-  <strong>AI-Powered Career Intelligence & Opportunity Matching Platform</strong>
-  <br/>
+<p>
+  <strong>AI-Powered Career Intelligence & Opportunity Matching Platform</strong><br/>
   Bridging the gap between student skills and industry expectations.
 </p>
 
-<p align="center">
+<p>
   <a href="https://meritradar-project.onrender.com">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-Explore%20MeritRadar-0F9D8A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-Explore%20MeritRadar-0F9D8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
   </a>
-  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" alt="React and TypeScript"/>
+  <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js and Express"/>
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=for-the-badge" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 </p>
+
+[Live Demo](https://meritradar-project.onrender.com) · [Repository](https://github.com/divyansh805/MeritRadar-Project) · [Report an Issue](https://github.com/divyansh805/MeritRadar-Project/issues)
+
+</div>
 
 ---
 
@@ -28,7 +32,21 @@ Traditional job platforms primarily focus on displaying vacancies. MeritRadar ta
 
 It transforms career preparation into a more structured, personalized and data-driven experience.
 
-**Live Demo:** https://meritradar-project.onrender.com
+---
+
+## 🖥️ Platform Preview
+
+### 1. MeritRadar Landing Page
+
+<p align="center">
+  <img src="assets/meritradar-landing.webp" alt="MeritRadar landing page and AI-powered career intelligence preview" width="100%"/>
+</p>
+
+### 2. MeritRadar Workflow & Core Modules
+
+<p align="center">
+  <img src="assets/meritradar-workflow.webp" alt="MeritRadar workflow featuring Job Intelligence, Opportunity Unlock Radar, Profile Builder and Resume Intelligence" width="100%"/>
+</p>
 
 ---
 
@@ -271,26 +289,24 @@ MeritRadar aims to make career preparation more accessible and practical by help
 
 ## 👨‍💻 Project Information
 
-**Project Name:** MeritRadar
-
-**Project Category:** AI / Career Technology / EdTech
-
-**Application Type:** Full-Stack Web Application
-
-**Deployment:** Render
-
-**Repository:** https://github.com/divyansh805/MeritRadar-Project
-
-**Live Application:** https://meritradar-project.onrender.com
+| Detail | Information |
+|---|---|
+| **Project Name** | MeritRadar |
+| **Project Category** | AI / Career Technology / EdTech |
+| **Application Type** | Full-Stack Web Application |
+| **Deployment** | Render |
+| **Repository** | [MeritRadar-Project](https://github.com/divyansh805/MeritRadar-Project) |
+| **Live Application** | [meritradar-project.onrender.com](https://meritradar-project.onrender.com) |
 
 ---
 
-<p align="center">
-  <strong>MERITRADAR</strong>
-  <br/>
-  Your Potential. Your Opportunities.
-  <br/><br/>
-  <em>Understand Your Skills. Discover Your Potential. Unlock Your Opportunities.</em>
-  <br/><br/>
-  ⭐ If you find this project interesting, consider giving the repository a star!
-</p>
+<div align="center">
+
+**MERITRADAR**  
+*Your Potential. Your Opportunities.*
+
+**Understand Your Skills. Discover Your Potential. Unlock Your Opportunities.**
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+</div>
